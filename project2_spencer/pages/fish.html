@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michigan Fish | Michigan Wildlife</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+    <!-- Shared navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="home.html">Michigan Wildlife</a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active"
+                           href="#" role="button" data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Explore Wildlife
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mammals.html">Mammals</a></li>
+                            <li><a class="dropdown-item" href="birds.html">Birds</a></li>
+                            <li><a class="dropdown-item" href="reptiles_amphibians.html">Reptiles &amp; Amphibians</a></li>
+                            <li><a class="dropdown-item active" aria-current="page" href="fish.html">Fish</a></li>
+                            <li><a class="dropdown-item" href="habitats.html">Habitats</a></li>
+                            <li><a class="dropdown-item" href="conservation.html">Conservation</a></li>
+                            <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+                            <li><a class="dropdown-item" href="wildlife_data.html">Wildlife Data</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <!-- Page Introduction -->
+    <header class="page-intro">
+        <div class="container">
+            <h1>Fish of Michigan</h1>
+            <p>
+                Michigan is surrounded by the Great Lakes and contains thousands
+                of inland lakes and rivers. These waterways provide habitats for
+                many different freshwater fish species.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container content-section">
+
+        <!-- Featured Fish -->
+        <section class="mb-5">
+            <h2 class="text-center mb-4">Featured Michigan Fish</h2>
+
+            <div class="row g-4">
+
+                <!-- Lake Trout -->
+                <article class="col-md-4">
+                    <div class="card h-100">
+                        <img src="../images/lake-trout.jpg" class="card-img-top"
+                             alt="Lake trout swimming underwater">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Lake Trout</h3>
+                            <p class="card-text">
+                                Lake trout live in cold, deep water and are found
+                                throughout the Great Lakes. They are an important
+                                native fish species in Michigan.
+                            </p>
+                            <p><strong>Habitat:</strong> Deep, cold lakes.</p>
+                            <p><strong>Diet:</strong> Smaller fish and aquatic organisms.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Walleye -->
+                <article class="col-md-4">
+                    <div class="card h-100">
+                        <img src="../images/walleye.jpg" class="card-img-top"
+                             alt="Walleye fish in freshwater">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Walleye</h3>
+                            <p class="card-text">
+                                Walleye are found in many Michigan lakes and rivers.
+                                They are known for their large eyes, which help them
+                                see in low-light conditions.
+                            </p>
+                            <p><strong>Habitat:</strong> Lakes and rivers.</p>
+                            <p><strong>Diet:</strong> Smaller fish and aquatic insects.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Smallmouth Bass -->
+                <article class="col-md-4">
+                    <div class="card h-100">
+                        <img src="../images/smallmouth-bass.jpg" class="card-img-top"
+                             alt="Smallmouth bass swimming in water">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Smallmouth Bass</h3>
+                            <p class="card-text">
+                                Smallmouth bass are active freshwater fish found
+                                in Michigan lakes and rivers. They often live near
+                                rocky areas and underwater structures.
+                            </p>
+                            <p><strong>Habitat:</strong> Clear lakes and rivers.</p>
+                            <p><strong>Diet:</strong> Insects, crayfish, and smaller fish.</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Fish Facts -->
+        <section class="mb-5">
+            <h2>Michigan Fish Facts</h2>
+            <ul>
+                <li>Michigan has thousands of inland lakes and many rivers.</li>
+                <li>The Great Lakes provide habitat for many native fish species.</li>
+                <li>Water quality is important for keeping fish populations healthy.</li>
+                <li>Different fish species live at different water depths and temperatures.</li>
+            </ul>
+        </section>
+
+        <!-- Fish Habitats -->
+        <section>
+            <h2>Where Do Michigan Fish Live?</h2>
+            <p>
+                Fish depend on healthy aquatic habitats for food, shelter, and
+                reproduction. Some species prefer deep, cold water, while others
+                are more common in shallow lakes, rivers, and rocky areas.
+                Protecting Michigan's waterways helps support fish and other
+                wildlife that depend on these ecosystems.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <!-- Shared website footer -->
+<footer class="text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <h2 class="h5">Michigan Wildlife and Nature</h2>
+                <p>
+                    Explore Michigan's wildlife, natural habitats,
+                    and conservation efforts.
+                </p>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <h2 class="h5">Explore the Website</h2>
+                <ul class="list-unstyled">
+                    <li><a href="home.html" class="text-white">Home</a></li>
+                    <li><a href="mammals.html" class="text-white">Mammals</a></li>
+                    <li><a href="birds.html" class="text-white">Birds</a></li>
+                    <li><a href="reptiles_amphibians.html" class="text-white">Reptiles &amp; Amphibians</a></li>
+                    <li><a href="fish.html" class="text-white">Fish</a></li>
+                    <li><a href="habitats.html" class="text-white">Habitats</a></li>
+                    <li><a href="conservation.html" class="text-white">Conservation</a></li>
+                    <li><a href="gallery.html" class="text-white">Gallery</a></li>
+                    <li><a href="wildlife_data.html" class="text-white">Wildlife Data</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">
+            &copy; 2026 Michigan Wildlife Website | ISYS 188 Project
+        </p>
+    </div>
+</footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
